@@ -62,8 +62,8 @@
     "@ionic/angular-toolkit": "^13.0.0",
     "@playwright/test": "^1.65.1",
     "@types/jasmine": "~7.0.0",
-    "@typescript-eslint/eslint-plugin": "^8.72.2",
-    "@typescript-eslint/parser": "^8.72.2",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
     "angular-eslint": "^22.6.0",
     "eslint": "^9.39.5",
     "eslint-plugin-import": "^2.29.1",
@@ -78,7 +78,7 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.3.0",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.74.0"
   },
   "allowScripts": {
     "sharp@0.32.6": true
